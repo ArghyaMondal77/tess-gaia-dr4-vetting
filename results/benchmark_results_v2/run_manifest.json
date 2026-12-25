@@ -1,0 +1,24 @@
+{
+  "completed_utc": "2026-12-25T07:30:41Z",
+  "device": "cuda:0",
+  "n_stars": 2186,
+  "epochs": 40,
+  "seeds": [
+    42,
+    43,
+    44
+  ],
+  "has_lightgbm": true,
+  "outputs": [
+    "bootstrap_significance.csv",
+    "cv_metrics_main.csv",
+    "fig1_roc_and_calibration.png",
+    "fig2_ablation_and_slices.png",
+    "fig3_conformal_and_gates.png",
+    "hard_slice_metrics.csv",
+    "oof_predictions.npz",
+    "single_feature_audit.csv",
+    "star_audit_v2.csv",
+    "temporal_holdout_metrics.csv"
+  ]
+}

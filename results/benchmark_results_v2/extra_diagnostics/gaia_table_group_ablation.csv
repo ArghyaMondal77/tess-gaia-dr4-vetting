@@ -1,0 +1,8 @@
+Feature_Set,HGB_AUC,HGB_Brier,LGB_AUC,LGB_Brier
+TESS_diag + LC_diag (no SNR),0.8192,0.1726,0.8186,0.1734
++ gaia_source (RUWE/AEN/IPD),0.8524,0.1556,0.851,0.1568
++ all_source_rvs + rv_flags,0.898,0.1283,0.9011,0.1252
++ vari_rad_vel_statistics,0.9202,0.1111,0.9223,0.1093
++ nss_two_body_orbit + nss_flg,0.9216,0.1105,0.9226,0.109
++ vari_summary + vari_eb (FULL),0.9281,0.1053,0.9289,0.1041
+FULL minus g_skewness (check),0.9286,0.1039,0.9285,0.1036

@@ -1,0 +1,287 @@
+{
+  "pipeline_part": "2_gaia_dr4_unified",
+  "pipeline_version": "2.2",
+  "status": "complete",
+  "started_utc": "2026-12-24T16:40:27Z",
+  "completed_utc": "2026-12-24T20:14:22Z",
+  "seed": 42,
+  "part1_inputs": {
+    "arrays_npz": "/kaggle/input/datasets/arghyamondal15012006/tess-core-v2/tess_core_v2/tess_core_arrays_v2.npz",
+    "catalog_csv": "/kaggle/input/datasets/arghyamondal15012006/tess-core-v2/tess_core_v2/tess_core_catalog_v2.csv"
+  },
+  "gaia_table_status": {
+    "gaia_source": {
+      "table": "gaiadr4.gaia_source",
+      "status": "complete",
+      "probe_method": "tap_schema",
+      "rows": 2179,
+      "columns": [
+        "source_id",
+        "ra",
+        "dec",
+        "parallax",
+        "parallax_error",
+        "ruwe",
+        "astrometric_excess_noise",
+        "ipd_frac_multi_peak",
+        "ipd_frac_odd_win",
+        "pmra",
+        "pmdec",
+        "phot_g_mean_mag",
+        "bp_rp",
+        "phot_variable_flag",
+        "radial_velocity",
+        "radial_velocity_error",
+        "rv_nb_transits",
+        "rv_invalid_reason",
+        "grvs_mag",
+        "grvs_mag_invalid_reason"
+      ],
+      "failed_ids": 0
+    },
+    "all_source_flags": {
+      "table": "gaiadr4.all_source_flags",
+      "status": "complete",
+      "probe_method": "tap_schema",
+      "rows": 2179,
+      "columns": [
+        "source_id",
+        "phot_variable_flag",
+        "non_single_star",
+        "has_all_source_rvs_rv",
+        "has_epoch_rv",
+        "has_epoch_photometry"
+      ],
+      "failed_ids": 0
+    },
+    "all_source_rvs": {
+      "table": "gaiadr4.all_source_rvs",
+      "status": "complete",
+      "probe_method": "top1_probe",
+      "rows": 2173,
+      "columns": [
+        "source_id",
+        "radial_velocity_single_is_valid",
+        "rv_invalid_reason",
+        "grvs_mag_is_valid",
+        "grvs_mag",
+        "grvs_mag_mad",
+        "grvs_mag_amplitude_robust",
+        "rv_nb_transits",
+        "rv_chisq_pvalue",
+        "rv_amplitude_robust",
+        "radial_velocity_single",
+        "radial_velocity_single_error"
+      ],
+      "failed_ids": 0
+    },
+    "vari_rad_vel_statistics": {
+      "table": "gaiadr4.vari_rad_vel_statistics",
+      "status": "complete",
+      "probe_method": "tap_schema",
+      "rows": 1237,
+      "columns": [
+        "source_id",
+        "num_selected_rv",
+        "range_rv",
+        "trimmed_range_rv",
+        "std_dev_rv",
+        "iqr_rv",
+        "abbe_rv",
+        "stetson_rv",
+        "std_dev_over_rms_err_rv",
+        "skewness_rv",
+        "kurtosis_rv"
+      ],
+      "failed_ids": 0
+    },
+    "nss_two_body_orbit": {
+      "table": "gaiadr4.nss_two_body_orbit",
+      "status": "complete",
+      "probe_method": "tap_schema",
+      "rows": 459,
+      "columns": [
+        "source_id",
+        "period",
+        "period_error",
+        "eccentricity",
+        "eccentricity_error",
+        "semi_amplitude_primary",
+        "semi_amplitude_primary_error",
+        "significance",
+        "flags",
+        "bit_index"
+      ],
+      "failed_ids": 0
+    },
+    "vari_eclipsing_binary": {
+      "table": "gaiadr4.vari_eclipsing_binary",
+      "status": "complete",
+      "probe_method": "tap_schema",
+      "rows": 5,
+      "columns": [
+        "source_id",
+        "global_ranking",
+        "frequency",
+        "frequency_error",
+        "derived_primary_ecl_depth",
+        "derived_primary_ecl_duration",
+        "derived_secondary_ecl_depth",
+        "derived_secondary_ecl_duration",
+        "reduced_chi2",
+        "geom_model_reference_level",
+        "model_type"
+      ],
+      "failed_ids": 0
+    },
+    "vari_summary": {
+      "table": "gaiadr4.vari_summary",
+      "status": "complete",
+      "probe_method": "tap_schema",
+      "rows": 1313,
+      "columns": [
+        "source_id",
+        "num_selected_g_fov",
+        "mean_mag_g_fov",
+        "median_mag_g_fov",
+        "std_dev_mag_g_fov",
+        "mad_mag_g_fov",
+        "iqr_mag_g_fov",
+        "abbe_mag_g_fov",
+        "stetson_mag_g_fov",
+        "std_dev_over_rms_err_mag_g_fov",
+        "skewness_mag_g_fov",
+        "kurtosis_mag_g_fov",
+        "trimmed_range_mag_g_fov",
+        "outlier_median_g_fov"
+      ],
+      "failed_ids": 0
+    },
+    "vari_planetary_transit": {
+      "table": "gaiadr4.vari_planetary_transit",
+      "status": "complete",
+      "probe_method": "tap_schema",
+      "rows": 200,
+      "columns": [
+        "source_id",
+        "transit_period",
+        "transit_depth",
+        "transit_duration",
+        "num_in_transit",
+        "transit_reference_time"
+      ],
+      "failed_ids": 0
+    }
+  },
+  "counts": {
+    "n_total": 2186,
+    "n_planets_cp_kp": 1195,
+    "n_false_positives": 991,
+    "resolution_path_counts": {
+      "dr2_to_dr3_to_dr4": 2178,
+      "missing_tic_gaia_id": 5,
+      "dr2_to_dr3_direct_dr4": 3
+    },
+    "crowdsap_source_counts": {
+      "lc_header": 2186
+    },
+    "n_has_gaia_dr4": 2180,
+    "n_rv_flagged_invalid": 64,
+    "n_rv_flagged_invalid_gt50kms": 27,
+    "n_planets_rv_flagged_invalid_gt50kms": 6,
+    "n_non_single_star_flag": 594,
+    "n_has_vari_rv_stats": 1237,
+    "n_has_nss_two_body_orbit": 313,
+    "n_has_vari_eclipsing_binary": 5,
+    "n_has_vari_summary": 1313,
+    "n_has_vari_planetary_transit": 200,
+    "n_temporal_holdout": 449,
+    "temporal_holdout_sector_min": 61,
+    "sector_min": 1,
+    "sector_max": 109
+  },
+  "schemas": {
+    "tess_diag_features": [
+      "crowdsap_effective",
+      "flfrcsap_lc",
+      "diff_offset_px",
+      "diff_centroid_offset_px",
+      "diff_snr",
+      "in_ap_diff_frac",
+      "edge_pad_frac",
+      "is_edge_peak"
+    ],
+    "lc_diag_features": [
+      "transit_snr",
+      "v_shape_index",
+      "odd_even_abs_sigma",
+      "secondary_eclipse_snr",
+      "transit_duty_cycle",
+      "single_transit_snr"
+    ],
+    "gaia_physics_features": [
+      "log1p_ruwe",
+      "log1p_astrometric_excess_noise",
+      "log1p_astrometric_excess_noise_sig",
+      "ipd_frac_multi_peak",
+      "ipd_frac_odd_win",
+      "log1p_grvs_mag_mad",
+      "rv_chisq_pvalue",
+      "log1p_rv_amplitude_robust",
+      "log1p_grvs_mag_amplitude_robust",
+      "log1p_rv_std_over_rms_err",
+      "log1p_rv_trimmed_range",
+      "log1p_rv_std_dev",
+      "log1p_rv_range",
+      "log1p_rv_iqr",
+      "rv_abbe",
+      "arcsinh_rv_stetson",
+      "log1p_g_std_dev",
+      "log1p_g_mad",
+      "log1p_g_iqr",
+      "g_abbe",
+      "arcsinh_g_stetson",
+      "log1p_g_std_over_rms_err",
+      "g_skewness",
+      "arcsinh_g_kurtosis",
+      "log1p_g_trimmed_range",
+      "g_outlier_median",
+      "eb_global_ranking",
+      "log1p_eb_primary_depth",
+      "log1p_eb_secondary_depth",
+      "log1p_eb_reduced_chi2",
+      "log1p_nss_period",
+      "nss_eccentricity",
+      "log1p_nss_semi_amp_primary"
+    ],
+    "gaia_confounder_features": [
+      "log1p_parallax_snr",
+      "bp_rp",
+      "phot_g_mean_mag",
+      "grvs_mag",
+      "log1p_rv_nb_transits",
+      "log1p_num_selected_rv",
+      "log1p_num_selected_g_fov"
+    ],
+    "gaia_quality_flags": [
+      "has_gaia_dr4",
+      "rv_single_valid",
+      "rv_flagged_invalid",
+      "grvs_valid",
+      "has_vari_rv_stats",
+      "non_single_star_flag",
+      "phot_variable_flag",
+      "gaia_sep_ok",
+      "has_nss_two_body_orbit",
+      "has_vari_eclipsing_binary",
+      "has_vari_summary",
+      "has_vari_planetary_transit"
+    ]
+  },
+  "files": {
+    "dataset_npz": "/kaggle/working/tess_gaia_dr4_v2/tess_gaia_dr4_dataset_v2.npz",
+    "dataset_npz_mb": 8.69,
+    "catalog_csv": "/kaggle/working/tess_gaia_dr4_v2/tess_gaia_dr4_catalog_v2.csv",
+    "catalog_csv_mb": 1.4
+  }
+}

@@ -1,0 +1,15 @@
+Test,Model,Recall@5%FPR,Recall@10%FPR,Prec@Top25%,Prec@Top50%,TP,FP,FN,TN
+Stacked,M0_lc_only,0.204,0.498,0.853,0.823,979,267,216,724
+Stacked,M1_tess_full,0.483,0.625,0.941,0.838,978,234,217,757
+Stacked,M3_gaia_phys_only,0.41,0.582,0.908,0.812,1040,320,155,671
+Stacked,M4_concat_masked_nobias,0.756,0.848,0.974,0.918,1068,139,127,852
+Stacked,M5_gated_masked_nobias,0.739,0.859,0.984,0.92,1077,146,118,845
+Stacked,T3_hgb_tess_gaia_nobias,0.659,0.794,0.963,0.892,1049,169,146,822
+Stacked,H1_hybrid_nn_tree_nobias,0.776,0.866,0.978,0.926,1080,133,115,858
+Single-dip,M0_lc_only,0.168,0.343,0.799,0.704,824,368,371,623
+Single-dip,M1_tess_full,0.366,0.514,0.877,0.788,934,298,261,693
+Single-dip,M3_gaia_phys_only,0.41,0.582,0.908,0.812,1040,320,155,671
+Single-dip,M4_concat_masked_nobias,0.638,0.77,0.963,0.884,1029,178,166,813
+Single-dip,M5_gated_masked_nobias,0.651,0.771,0.962,0.891,1036,168,159,823
+Single-dip,T3_hgb_tess_gaia_nobias,0.67,0.778,0.958,0.887,1036,171,159,820
+Single-dip,H1_hybrid_nn_tree_nobias,0.677,0.811,0.973,0.902,1052,161,143,830

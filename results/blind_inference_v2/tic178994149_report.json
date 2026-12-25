@@ -1,0 +1,54 @@
+{
+  "tid": 178994149,
+  "toi": "PHT-S98",
+  "disp": "UNCLAIMED",
+  "sector": "s0098",
+  "pl_orbper": NaN,
+  "pl_trandurh": 2.3,
+  "pl_trandep_ppm": 23000.0,
+  "st_tmag": 13.6,
+  "crowdsap_eff": 0.954,
+  "diff_cent_px": 0.134,
+  "in_ap_diff_frac": 0.544,
+  "gaia_dr4_id": "4879180296770956416",
+  "gaia_sep_arcsec": 0.255,
+  "rv_dr4_kms": -1.629,
+  "rv_dr4_err": 3.248,
+  "rv_amp_kms": 179.808,
+  "rv_invalid_reason": 0.0,
+  "nss_flag": 0,
+  "vari_planet_flag": 0,
+  "gaia_parallax_mas": 8.628,
+  "p_M1_sgl": 0.8644,
+  "p_M5_sgl": 0.5827,
+  "p_M5_sgl_std": 0.222,
+  "p_T3_sgl": 0.4856,
+  "p_H1_sgl": 0.624,
+  "set90_sgl": "{1:planet}",
+  "p_M1_stk": NaN,
+  "p_M5_stk": NaN,
+  "p_M5_stk_std": NaN,
+  "p_T3_stk": NaN,
+  "p_H1_stk": NaN,
+  "set90_stk": "N/A (single-transit)",
+  "set90_mondrian_stk": "N/A",
+  "exofop_url": "https://exofop.ipac.caltech.edu/tess/target.php?id=178994149",
+  "p_H2_lgb_stk": NaN,
+  "p_H2_lgb_sgl": 0.5854,
+  "single_dip_gates_M5": {
+    "lc": 0.382,
+    "img": 0.263,
+    "lcdiag": 0.261,
+    "gaia": 0.659
+  },
+  "period_sensitivity_duty_cycle": {
+    "P=30d": {
+      "M5_sgl": 0.5351,
+      "H1_sgl": 0.5949
+    },
+    "P=60d": {
+      "M5_sgl": 0.5336,
+      "H1_sgl": 0.5937
+    }
+  }
+}
